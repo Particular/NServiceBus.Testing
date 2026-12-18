@@ -1,0 +1,105 @@
+The following nullable warnings are present in NServiceBus.Testing.csproj.
+Changes that make this list longer should not be approved.
+-----
+
+src/NServiceBus.Testing/NSB.Testing.Fakes/DefaultTestingLoggerFactory.cs
+  CS8604: Possible null reference argument for parameter 'name' in 'ILog DefaultTestingLoggerFactory.GetLogger(string name)'.
+
+src/NServiceBus.Testing/NSB.Testing.Fakes/NamedLogger.cs
+  CS8614: Nullability of reference types in type of parameter 'args' of 'void NamedLogger.DebugFormat(string format, params object[] args)' doesn't match implicitly implemented member 'void ILog.DebugFormat(string format, params object?[] args)'.
+  CS8614: Nullability of reference types in type of parameter 'args' of 'void NamedLogger.ErrorFormat(string format, params object[] args)' doesn't match implicitly implemented member 'void ILog.ErrorFormat(string format, params object?[] args)'.
+  CS8614: Nullability of reference types in type of parameter 'args' of 'void NamedLogger.FatalFormat(string format, params object[] args)' doesn't match implicitly implemented member 'void ILog.FatalFormat(string format, params object?[] args)'.
+  CS8614: Nullability of reference types in type of parameter 'args' of 'void NamedLogger.InfoFormat(string format, params object[] args)' doesn't match implicitly implemented member 'void ILog.InfoFormat(string format, params object?[] args)'.
+  CS8614: Nullability of reference types in type of parameter 'args' of 'void NamedLogger.WarnFormat(string format, params object[] args)' doesn't match implicitly implemented member 'void ILog.WarnFormat(string format, params object?[] args)'.
+  CS8767: Nullability of reference types in type of parameter 'exception' of 'void NamedLogger.Debug(string message, Exception exception)' doesn't match implicitly implemented member 'void ILog.Debug(string? message, Exception? exception)' (possibly because of nullability attributes).
+  CS8767: Nullability of reference types in type of parameter 'exception' of 'void NamedLogger.Error(string message, Exception exception)' doesn't match implicitly implemented member 'void ILog.Error(string? message, Exception? exception)' (possibly because of nullability attributes).
+  CS8767: Nullability of reference types in type of parameter 'exception' of 'void NamedLogger.Fatal(string message, Exception exception)' doesn't match implicitly implemented member 'void ILog.Fatal(string? message, Exception? exception)' (possibly because of nullability attributes).
+  CS8767: Nullability of reference types in type of parameter 'exception' of 'void NamedLogger.Info(string message, Exception exception)' doesn't match implicitly implemented member 'void ILog.Info(string? message, Exception? exception)' (possibly because of nullability attributes).
+  CS8767: Nullability of reference types in type of parameter 'exception' of 'void NamedLogger.Warn(string message, Exception exception)' doesn't match implicitly implemented member 'void ILog.Warn(string? message, Exception? exception)' (possibly because of nullability attributes).
+  CS8767: Nullability of reference types in type of parameter 'message' of 'void NamedLogger.Debug(string message)' doesn't match implicitly implemented member 'void ILog.Debug(string? message)' (possibly because of nullability attributes).
+  CS8767: Nullability of reference types in type of parameter 'message' of 'void NamedLogger.Debug(string message, Exception exception)' doesn't match implicitly implemented member 'void ILog.Debug(string? message, Exception? exception)' (possibly because of nullability attributes).
+  CS8767: Nullability of reference types in type of parameter 'message' of 'void NamedLogger.Error(string message)' doesn't match implicitly implemented member 'void ILog.Error(string? message)' (possibly because of nullability attributes).
+  CS8767: Nullability of reference types in type of parameter 'message' of 'void NamedLogger.Error(string message, Exception exception)' doesn't match implicitly implemented member 'void ILog.Error(string? message, Exception? exception)' (possibly because of nullability attributes).
+  CS8767: Nullability of reference types in type of parameter 'message' of 'void NamedLogger.Fatal(string message)' doesn't match implicitly implemented member 'void ILog.Fatal(string? message)' (possibly because of nullability attributes).
+  CS8767: Nullability of reference types in type of parameter 'message' of 'void NamedLogger.Fatal(string message, Exception exception)' doesn't match implicitly implemented member 'void ILog.Fatal(string? message, Exception? exception)' (possibly because of nullability attributes).
+  CS8767: Nullability of reference types in type of parameter 'message' of 'void NamedLogger.Info(string message)' doesn't match implicitly implemented member 'void ILog.Info(string? message)' (possibly because of nullability attributes).
+  CS8767: Nullability of reference types in type of parameter 'message' of 'void NamedLogger.Info(string message, Exception exception)' doesn't match implicitly implemented member 'void ILog.Info(string? message, Exception? exception)' (possibly because of nullability attributes).
+  CS8767: Nullability of reference types in type of parameter 'message' of 'void NamedLogger.Warn(string message)' doesn't match implicitly implemented member 'void ILog.Warn(string? message)' (possibly because of nullability attributes).
+  CS8767: Nullability of reference types in type of parameter 'message' of 'void NamedLogger.Warn(string message, Exception exception)' doesn't match implicitly implemented member 'void ILog.Warn(string? message, Exception? exception)' (possibly because of nullability attributes).
+
+src/NServiceBus.Testing/NSB.Testing.Fakes/OutgoingMessageExtensions.cs
+  CS8603: Possible null reference return.
+
+src/NServiceBus.Testing/NSB.Testing.Fakes/TestableAuditContext.cs
+  CS8618: Non-nullable property 'AuditAction' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+
+src/NServiceBus.Testing/NSB.Testing.Fakes/TestableIncomingContext.cs
+  CS8625: Cannot convert null literal to non-nullable reference type.
+
+src/NServiceBus.Testing/NSB.Testing.Fakes/TestableIncomingLogicalMessageContext.cs
+  CS8625: Cannot convert null literal to non-nullable reference type.
+
+src/NServiceBus.Testing/NSB.Testing.Fakes/TestableInvokeHandlerContext.cs
+  CS8618: Non-nullable property 'SynchronizedStorageSession' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+  CS8625: Cannot convert null literal to non-nullable reference type.
+
+src/NServiceBus.Testing/NSB.Testing.Fakes/TestableMessageHandlerContext.cs
+  CS8625: Cannot convert null literal to non-nullable reference type.
+
+src/NServiceBus.Testing/NSB.Testing.Fakes/TestableMessageProcessingContext.cs
+  CS8604: Possible null reference argument for parameter 'message' in 'Task TestableMessageProcessingContext.Reply(object message, ReplyOptions options)'.
+  CS8625: Cannot convert null literal to non-nullable reference type.
+
+src/NServiceBus.Testing/NSB.Testing.Fakes/TestableMessageSession.cs
+  CS8604: Possible null reference argument for parameter 'message' in 'Task TestableMessageSession.Publish(object message, PublishOptions publishOptions, CancellationToken cancellationToken = default(CancellationToken))'.
+  CS8604: Possible null reference argument for parameter 'message' in 'Task TestableMessageSession.Send(object message, SendOptions sendOptions, CancellationToken cancellationToken = default(CancellationToken))'.
+  CS8625: Cannot convert null literal to non-nullable reference type.
+  CS8629: Nullable value type may be null.
+
+src/NServiceBus.Testing/NSB.Testing.Fakes/TestablePipelineContext.cs
+  CS8604: Possible null reference argument for parameter 'message' in 'Task TestablePipelineContext.Publish(object message, PublishOptions options)'.
+  CS8604: Possible null reference argument for parameter 'message' in 'Task TestablePipelineContext.Send(object message, SendOptions options)'.
+  CS8625: Cannot convert null literal to non-nullable reference type.
+  CS8629: Nullable value type may be null.
+
+src/NServiceBus.Testing/NSB.Testing.Fakes/TestableRecoverabilityContext.cs
+  CS8618: Non-nullable property 'RecoverabilityAction' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+
+src/NServiceBus.Testing/NSB.Testing.Fakes/TestingExtensions.cs
+  CS8600: Converting null literal or possible null value to non-nullable type.
+  CS8603: Possible null reference return.
+
+src/NServiceBus.Testing/NSB.Testing.Fakes/TestingLoggerFactory.cs
+  CS8618: Non-nullable field 'lazyLevel' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable.
+  CS8618: Non-nullable field 'lazyWriter' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable.
+  CS8618: Non-nullable field 'testingLoggerFactory' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable.
+  CS8625: Cannot convert null literal to non-nullable reference type.
+
+src/NServiceBus.Testing/Sagas/NonDurableStorage/NonDurableSagaPersister.cs
+  CS8600: Converting null literal or possible null value to non-nullable type.
+  CS8604: Possible null reference argument for parameter 'methodInfo' in 'void ILGenerator.EmitCall(OpCode opcode, MethodInfo methodInfo, Type[]? optionalParameterTypes)'.
+  CS8619: Nullability of reference types in value of type 'Task<TSagaData?>' doesn't match target type 'Task<TSagaData>'.
+  CS8765: Nullability of type of parameter 'obj' doesn't match overridden member (possibly because of nullability attributes).
+
+src/NServiceBus.Testing/Sagas/NonDurableStorage/NonDurableSynchronizedStorageSession.cs
+  CS8618: Non-nullable property 'Transaction' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+  CS8625: Cannot convert null literal to non-nullable reference type.
+
+src/NServiceBus.Testing/Sagas/QueuedSagaMessage.cs
+  CS8625: Cannot convert null literal to non-nullable reference type.
+
+src/NServiceBus.Testing/Sagas/SagaMapper.cs
+  CS8601: Possible null reference assignment.
+  CS8603: Possible null reference return.
+  CS8617: Nullability of reference types in type of parameter 'messageProperty' doesn't match implemented member 'void IConfigureHowToFindSagaWithMessage.ConfigureMapping<TSagaEntity, TMessage>(Expression<Func<TSagaEntity, object?>> sagaEntityProperty, Expression<Func<TMessage, object?>> messageProperty)'.
+  CS8617: Nullability of reference types in type of parameter 'sagaEntityProperty' doesn't match implemented member 'void IConfigureHowToFindSagaWithMessage.ConfigureMapping<TSagaEntity, TMessage>(Expression<Func<TSagaEntity, object?>> sagaEntityProperty, Expression<Func<TMessage, object?>> messageProperty)'.
+  CS8617: Nullability of reference types in type of parameter 'sagaEntityProperty' doesn't match implemented member 'void IConfigureHowToFindSagaWithMessageHeaders.ConfigureMapping<TSagaEntity, TMessage>(Expression<Func<TSagaEntity, object?>> sagaEntityProperty, string headerName)'.
+  CS8625: Cannot convert null literal to non-nullable reference type.
+
+src/NServiceBus.Testing/Sagas/TestableSaga.cs
+  CS8600: Converting null literal or possible null value to non-nullable type.
+  CS8603: Possible null reference return.
+  CS8604: Possible null reference argument for parameter 'message' in 'QueuedSagaMessage.QueuedSagaMessage(Type type, object message, IReadOnlyDictionary<string, string> headers = null, Guid? autoCorrelatedSagaId = null)'.
+  CS8618: Non-nullable property 'Data' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+  CS8618: Non-nullable property 'MappedValue' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+  CS8625: Cannot convert null literal to non-nullable reference type.
